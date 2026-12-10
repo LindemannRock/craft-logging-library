@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.21.1](https://github.com/LindemannRock/craft-logging-library/compare/v5.21.0...v5.21.1) - 2026-12-10
+
+
+### Fixed
+
+* **deps:** require Base 5.41 and Craft 5.12.5 ([d361e41](https://github.com/LindemannRock/craft-logging-library/commit/d361e41539efa43a2aaf7fede763e448cc143dc3))
+
 ## [5.21.0](https://github.com/LindemannRock/craft-logging-library/compare/v5.20.0...v5.21.0) - 2026-11-27
 
 
