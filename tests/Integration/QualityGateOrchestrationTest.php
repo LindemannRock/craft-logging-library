@@ -69,17 +69,17 @@ final class QualityGateOrchestrationTest extends TestCase
 
         $craftConstraint = $composer['require']['craftcms/cms'] ?? null;
         self::assertIsString($craftConstraint);
-        self::assertSame('^5.12.5', $craftConstraint);
-        self::assertFalse(Semver::satisfies('5.12.4', $craftConstraint));
-        self::assertTrue(Semver::satisfies('5.12.5', $craftConstraint));
+        self::assertSame('^5.12.6', $craftConstraint);
+        self::assertFalse(Semver::satisfies('5.12.5', $craftConstraint));
+        self::assertTrue(Semver::satisfies('5.12.6', $craftConstraint));
         self::assertTrue(Semver::satisfies('5.99.0', $craftConstraint));
         self::assertFalse(Semver::satisfies('6.0.0', $craftConstraint));
 
         $baseConstraint = $composer['require']['lindemannrock/craft-plugin-base'] ?? null;
         self::assertIsString($baseConstraint);
-        self::assertSame('^5.41', $baseConstraint);
-        self::assertFalse(Semver::satisfies('5.40.99', $baseConstraint));
-        self::assertTrue(Semver::satisfies('5.41.0', $baseConstraint));
+        self::assertSame('^5.41.1', $baseConstraint);
+        self::assertFalse(Semver::satisfies('5.41.0', $baseConstraint));
+        self::assertTrue(Semver::satisfies('5.41.1', $baseConstraint));
         self::assertTrue(Semver::satisfies('5.99.0', $baseConstraint));
         self::assertFalse(Semver::satisfies('6.0.0', $baseConstraint));
 
