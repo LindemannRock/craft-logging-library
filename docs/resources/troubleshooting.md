@@ -2,6 +2,10 @@
 
 Use these checks when a log destination, viewer, or Runtime Logs result does not match what you expect.
 
+## Why are some labels still in English after I select Bokmål?
+
+Check that your account **Language** is Norwegian Bokmål. Changing the formatting locale alone leaves the interface language unchanged. If you use custom translations, check the [Bokmål override path](translations.md) for this plugin. Shared controls use `translations/nb/lindemannrock-base.php`.
+
 ## Log file is empty or not created
 
 1. Verify Logging Library is installed and enabled: **Settings → Plugins → Logging Library**
