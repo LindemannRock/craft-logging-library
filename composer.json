@@ -29,9 +29,9 @@
 	},
 	"require": {
 		"php": "^8.2",
-		"craftcms/cms": "^5.12.6",
+		"craftcms/cms": "^5.12.7",
 		"yii2mod/yii2-array-query": "^1.4",
-		"lindemannrock/craft-plugin-base": "^5.41.1"
+		"lindemannrock/craft-plugin-base": "^5.43.0"
 	},
 	"require-dev": {
 		"craftcms/ecs": "dev-main",
