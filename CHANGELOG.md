@@ -1,6 +1,6 @@
 # Changelog
 
-## [5.21.3](https://github.com/LindemannRock/craft-logging-library/compare/v5.21.2...v5.21.3) (2026-12-21)
+## [5.21.3](https://github.com/LindemannRock/craft-logging-library/compare/v5.21.2...v5.21.3) - 2026-12-21
 
 
 ### Fixed
