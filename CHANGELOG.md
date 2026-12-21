@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.21.3](https://github.com/LindemannRock/craft-logging-library/compare/v5.21.2...v5.21.3) - 2026-12-21
+
+
+### Fixed
+
+* **cp:** display Norwegian Bokmål for Craft accounts ([a553569](https://github.com/LindemannRock/craft-logging-library/commit/a5535696cef0a69aadd0864b30f586ce26fa6d85))
+* **deps:** require Craft CMS 5.12.7 and Base 5.43.0 ([5812607](https://github.com/LindemannRock/craft-logging-library/commit/5812607b4fdefa85a337173dfd44c61dd9b52436))
+
 ## [5.21.2](https://github.com/LindemannRock/craft-logging-library/compare/v5.21.1...v5.21.2) - 2026-12-11
 
 
