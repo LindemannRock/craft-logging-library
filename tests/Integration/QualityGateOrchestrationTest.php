@@ -23,6 +23,7 @@ use Symfony\Component\Process\Process;
 final class QualityGateOrchestrationTest extends TestCase
 {
     private const CONSTITUENTS = [
+        'php-diagnostics',
         'package-validation',
         'platform-compatibility',
         'composer-audit',
