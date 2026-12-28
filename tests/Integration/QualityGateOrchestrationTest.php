@@ -78,9 +78,9 @@ final class QualityGateOrchestrationTest extends TestCase
 
         $baseConstraint = $composer['require']['lindemannrock/craft-plugin-base'] ?? null;
         self::assertIsString($baseConstraint);
-        self::assertSame('^5.43.0', $baseConstraint);
-        self::assertFalse(Semver::satisfies('5.42.0', $baseConstraint));
-        self::assertTrue(Semver::satisfies('5.43.0', $baseConstraint));
+        self::assertSame('^5.44.0', $baseConstraint);
+        self::assertFalse(Semver::satisfies('5.43.0', $baseConstraint));
+        self::assertTrue(Semver::satisfies('5.44.0', $baseConstraint));
         self::assertTrue(Semver::satisfies('5.99.0', $baseConstraint));
         self::assertFalse(Semver::satisfies('6.0.0', $baseConstraint));
 

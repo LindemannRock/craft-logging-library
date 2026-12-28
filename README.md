@@ -34,7 +34,7 @@ For recent-activity visibility in the CP on those platforms, enable the bounded 
 
 - Craft CMS 5.12.7+
 - PHP 8.2+
-- [LindemannRock Plugin Base](https://github.com/LindemannRock/craft-plugin-base) 5.43.0+ (required by Composer)
+- [LindemannRock Plugin Base](https://github.com/LindemannRock/craft-plugin-base) 5.44.0+ (required by Composer)
 
 ## Installation
 
